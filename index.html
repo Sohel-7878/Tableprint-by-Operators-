@@ -1,0 +1,106 @@
+<html>
+	<head>
+		<title>
+			Tableprint By Operators
+		</title>
+		<style>
+		
+			body {
+				width:350px;
+				margin:100px auto;
+				padding:30px;
+				background:rgba(255,255,255,0.15);
+				backdrop-filter:blur(10px);
+				border-radius:20px;
+				box-shadow:0 10px 30px rgba(0,0,0,0.6);
+				text-align:center;
+			}
+			
+			.btn {
+				width:30%;
+				height:6%;
+				margin:auto;
+				display:flex;
+				justify-content:center;
+				align-items:center;
+				font-weight:bold;
+				font-size:18px;
+				border-radius:20px;
+				  padding:15px 35px;
+				border:none;
+				border-radius:50px;
+				background:linear-gradient(45deg,#ff512f,#dd2476);
+				color:white;
+				font-size:20px;
+				cursor:pointer;
+				transition:.4s;
+				font-weight:italic;
+			}
+			.p {
+				width:130px;
+				height:130px;
+				margin:25px auto;
+				border-radius:50%;
+				background:linear-gradient(135deg,#00c6ff,#0072ff);
+				color:white;
+				display:flex;
+				justify-content:center;
+				align-items:center;
+				font-size:45px;
+				font-weight:bold;
+				box-shadow:0 0 25px rgba(0,114,255,.6);
+				transition:.4s;
+			}
+			
+			.animate{
+				animation:pop .4s;
+				}
+
+				@keyframes pop{
+					0%{
+						transform:scale(.5);
+						opacity:0;
+					}
+					50%{
+						transform:scale(1.2);
+					}
+					100%{
+						transform:scale(1);
+						opacity:1;
+					}
+				}
+		</style>
+			
+	</head>
+		
+		
+	<body>
+		<button type="button" onclick="vt()" class="btn">
+				<i>table</i>
+		</button>
+		<p id="p1" class="p">
+			
+		</p>
+		<div class="animate">
+			
+		</div>
+	</body>
+	<script>
+			var a = 1;
+			var b = 0;
+			
+		 function vt() {
+			if (b < 10) {
+				
+				b++;
+				document.getElementById('p1').innerHTML = a * b;
+			} 
+			else  {
+				
+			    b = 1;
+				a++;
+				document.getElementById('p1').innerHTML = a;
+			}	
+		}
+	</script>
+</html>
